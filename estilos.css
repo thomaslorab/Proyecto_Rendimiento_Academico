@@ -1,0 +1,127 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    color: #1e293b;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+main {
+    width: 90%;
+    margin: auto;
+}
+
+.introduccion {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.estadisticas {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 25%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cbd5e1;
+}
+
+.tarjeta h3 {
+    color: #475569;
+}
+
+.tarjeta p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.conclusion {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.graficas {
+    margin-top: 30px;
+}
+
+.graficas h2 {
+    text-align: center;
+    color: #1e3a8a;
+}
+
+.contenedor-grafica {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cbd5e1;
+}
+
+.contenedor-grafica h3 {
+    text-align: center;
+    color: #475569;
+}
+
+.contenedor-grafica canvas {
+    max-height: 350px;
+}
+
+.informacion {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cbd5e1;
+}
+
+.informacion h2 {
+    color: #1e3a8a;
+}
+
+.informacion a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.informacion a:hover {
+    background-color: #1e3a8a;
+}
