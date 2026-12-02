@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendimiento Académico</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Análisis del Rendimiento Académico</h1>
+        <p>Estudio de los resultados académicos de los estudiantes</p>
+    </header>
+
+    <main>
+
+        <section class="introduccion">
+            <h2>Información del estudio</h2>
+            <p>
+                Este proyecto analiza el rendimiento de los estudiantes
+                en las áreas de matemáticas, lectura y escritura.
+            </p>
+        </section>
+
+        <section class="estadisticas">
+            <div class="tarjeta">
+                <h3>Total de estudiantes</h3>
+                <p id="total">1000</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Matemáticas</h3>
+                <p id="matematicas">66.09</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Lectura</h3>
+                <p id="lectura">69.17</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Escritura</h3>
+                <p id="escritura">68.05</p>
+            </div>
+        </section>
+
+<section class="graficas">
+
+    <h2>Gráficas del rendimiento académico</h2>
+
+    <div class="contenedor-grafica">
+        <h3>Comparación de promedios por asignatura</h3>
+        <canvas id="graficaMaterias"></canvas>
+    </div>
+
+    <div class="contenedor-grafica">
+        <h3>Distribución de estudiantes por género</h3>
+        <canvas id="graficaGenero"></canvas>
+    </div>
+
+</section>
+
+        <section class="conclusion">
+            <h2>Objetivo del proyecto</h2>
+            <p>
+                Identificar y comparar los resultados obtenidos por
+                los estudiantes en las tres áreas evaluadas.
+            </p>
+        </section>
+
+<section class="conclusion">
+    <h2>Conclusión del análisis</h2>
+
+    <p>
+        De acuerdo con los resultados obtenidos, lectura presenta
+        el promedio más alto con 69.17 puntos, seguida de escritura
+        con 68.05 puntos. Matemáticas presenta el promedio más bajo
+        con 66.09 puntos.
+    </p>
+</section>
+
+<section class="informacion">
+    <h2>Fuente de información</h2>
+
+    <p>
+        Para realizar este proyecto se utilizó una base de datos
+        de Kaggle con información de 1000 estudiantes.
+        Se analizaron sus resultados en matemáticas, lectura y escritura.
+    </p>
+
+    <p>
+        Los datos fueron utilizados con fines académicos
+        para estudiar el rendimiento de los estudiantes.
+    </p>
+
+    <a href="https://www.kaggle.com/datasets/spscientist/students-performance-in-exams"
+       target="_blank">
+        Consultar datos originales en Kaggle
+    </a>
+</section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto de Fundamentos de Programación</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
