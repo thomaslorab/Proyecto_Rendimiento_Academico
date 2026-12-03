@@ -24,7 +24,56 @@
                 en las áreas de matemáticas, lectura y escritura.
             </p>
         </section>
+        <section class="filtros">
 
+            <h2>Filtros de búsqueda</h2>
+
+            <p>Selecciona las características de los estudiantes que deseas analizar.</p>
+
+            <label for="genero">Género:</label>
+            <select id="genero">
+                <option value="todos">Todos</option>
+                <option value="male">Masculino</option>
+                <option value="female">Femenino</option>
+            </select>
+
+            <label for="grupo">Grupo étnico:</label>
+            <select id="grupo">
+                <option value="todos">Todos</option>
+                <option value="group A">Grupo A</option>
+                <option value="group B">Grupo B</option>
+                <option value="group C">Grupo C</option>
+                <option value="group D">Grupo D</option>
+                <option value="group E">Grupo E</option>
+            </select>
+
+            <label for="educacion">Educación de los padres:</label>
+            <select id="educacion">
+                <option value="todos">Todos</option>
+                <option value="some high school">Algo de secundaria</option>
+                <option value="high school">Secundaria</option>
+                <option value="some college">Algo de universidad</option>
+                <option value="associate's degree">Título técnico o asociado</option>
+                <option value="bachelor's degree">Título universitario</option>
+                <option value="master's degree">Maestría</option>
+            </select>
+
+            <label for="preparacion">Preparación para el examen:</label>
+            <select id="preparacion">
+                <option value="todos">Todos</option>
+                <option value="completed">Completado</option>
+                <option value="none">No completado</option>
+            </select>
+
+<button type="button" id="limpiarFiltros" class="boton-limpiar">
+    Limpiar filtros
+</button>
+
+<p id="resultadosFiltro" class="resultados-filtro">
+    Mostrando 1000 estudiantes
+</p>
+
+        </section>
         <section class="estadisticas">
             <div class="tarjeta">
                 <h3>Total de estudiantes</h3>
@@ -75,10 +124,12 @@
     <h2>Conclusión del análisis</h2>
 
     <p>
-        De acuerdo con los resultados obtenidos, lectura presenta
-        el promedio más alto con 69.17 puntos, seguida de escritura
-        con 68.05 puntos. Matemáticas presenta el promedio más bajo
-        con 66.09 puntos.
+        <p id="conclusionTexto">
+    De acuerdo con los resultados obtenidos, lectura presenta
+    el promedio más alto con 69.17 puntos, seguida de escritura
+    con 68.05 puntos. Matemáticas presenta el promedio más bajo
+    con 66.09 puntos.
+</p>
     </p>
 </section>
 
